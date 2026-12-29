@@ -1,0 +1,12 @@
+{
+  "name": "n8n-whatsapp-ai-sales-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Answers product questions on WhatsApp, collects orders, follows up on quiet chats and hands over to a person when needed.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
